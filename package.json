@@ -22,7 +22,7 @@
   },
   "homepage": "https://github.com/ramkrishna70/ionxmlrpc#readme",
   "dependencies": {
-    "@angular/common": "^10.0.1",
+    "@angular/common": "^19.2.16",
     "xml2json": "^0.12.0",
     "xmlbuilder": "^15.1.1"
   }
